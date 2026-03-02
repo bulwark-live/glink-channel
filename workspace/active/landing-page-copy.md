@@ -1,6 +1,7 @@
-# Vigil — Landing Page Copy
+# Bulwark — Landing Page Copy
 
 **Positioning:** Datadog for AI Safety
+**Tagline:** The wall between AI agents and catastrophe.
 **Audience:** Engineering leaders at companies deploying AI agents
 **Goal:** Email capture for early access waitlist
 
@@ -25,10 +26,10 @@ See everything your AI agents do. Stop them when they go wrong.
 Real-time behavioral telemetry for every AI agent in your stack. Actions taken, decisions made, tools called, data accessed — all in one dashboard. No more flying blind.
 
 ### 2. Catch Drift Before It Becomes Damage
-Vigil detects anomalous behavior patterns — goal drift, unauthorized capability use, unexpected tool access — and alerts your team in seconds, not hours.
+Bulwark detects anomalous behavior patterns — goal drift, unauthorized capability use, unexpected tool access — and alerts your team in seconds, not hours.
 
 ### 3. Kill Switch. Instant.
-When an agent goes off-script, Vigil can automatically contain it — pause execution, revoke tool access, or shut it down entirely. You set the policy. Vigil enforces it.
+When an agent goes off-script, Bulwark automatically contains it — pause execution, revoke tool access, or shut it down entirely. You set the policy. Bulwark enforces it.
 
 ---
 
@@ -40,7 +41,7 @@ When an agent goes off-script, Vigil can automatically contain it — pause exec
 ### Body
 In 2026, autonomous AI agents handle customer support, write code, manage infrastructure, and execute transactions. Most teams have zero observability into what their agents actually do — and no way to stop them when something goes wrong.
 
-Vigil changes that.
+Bulwark changes that.
 
 ---
 
@@ -66,6 +67,6 @@ Free tier for startups. No credit card required.
 ---
 
 ## META / SEO
-- **Page title:** Vigil — Real-Time Monitoring and Kill Switch for AI Agents
-- **Meta description:** Vigil monitors your autonomous AI agents in real-time. Detect anomalous behavior, enforce safety boundaries, and stop rogue agents instantly. Datadog for AI Safety.
-- **Keywords:** AI agent monitoring, AI safety, AI kill switch, autonomous AI observability, AI containment, agentic AI monitoring
+- **Page title:** Bulwark — Real-Time Monitoring and Kill Switch for AI Agents
+- **Meta description:** Bulwark monitors your autonomous AI agents in real-time. Detect anomalous behavior, enforce safety boundaries, and stop rogue agents instantly. The wall between AI agents and catastrophe.
+- **Keywords:** AI agent monitoring, AI safety, AI kill switch, autonomous AI observability, AI containment, agentic AI monitoring, Bulwark AI
