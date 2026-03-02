@@ -61,8 +61,129 @@ Would love 15 minutes to hear how your team thinks about agent observability.
 
 ---
 
+## Email 4: Lindy AI
+
+**To:** CTO, Lindy AI
+**Subject:** Your AI assistants book flights and send emails. What if one books the wrong one?
+
+Hi [Name],
+
+Lindy's AI assistants take real actions — booking meetings, sending emails, updating CRMs. That's powerful. But when an agent acts autonomously on behalf of a user, one mistake is one churned customer.
+
+We're building Bulwark: real-time monitoring and a kill switch for AI agents. Know exactly what every agent is doing. Stop it instantly when something goes wrong.
+
+15 minutes — I'd love to hear how you're thinking about safety for agents that take real-world actions.
+
+[Your name]
+
+---
+
+## Email 5: Adept AI
+
+**To:** VP Engineering, Adept AI
+**Subject:** Your AI navigates enterprise software. Who's watching every click?
+
+Hi [Name],
+
+Adept's agents interact with enterprise apps autonomously — clicking, typing, navigating. That's a huge unlock for productivity. But unauthorized actions, data access outside scope, or workflow deviations are invisible without behavioral monitoring.
+
+We're building Bulwark: real-time agent telemetry and automated containment. Every action logged, anomalies detected in seconds, kill switch ready when needed.
+
+Would love 15 minutes to discuss how you handle observability for agents operating inside enterprise UIs.
+
+[Your name]
+
+---
+
+## Email 6: Induced AI
+
+**To:** Head of Engineering, Induced AI
+**Subject:** Your browser agents act autonomously. Do you know what they're doing right now?
+
+Hi [Name],
+
+Induced's agents browse the web, fill forms, and execute workflows autonomously. That's incredibly useful — until an agent submits the wrong form, extracts the wrong data, or takes an action you didn't authorize.
+
+We're building Bulwark: real-time monitoring and a kill switch for AI agents. Full behavioral visibility. Instant containment when something goes off-script.
+
+15 minutes — I'd love to hear how your team thinks about observability for autonomous browser agents.
+
+[Your name]
+
+---
+
+## Email 7: Fixie / AI Agent Platform
+
+**To:** VP Engineering / Platform Lead, Fixie
+**Subject:** Your customers build agents on your platform. Can they monitor them?
+
+Hi [Name],
+
+Fixie enables developers to build and deploy AI agents. But your customers are shipping agents into production — and most have zero visibility into what those agents actually do.
+
+What if you could offer agent monitoring as a platform feature? We're building Bulwark: real-time behavioral telemetry, anomaly detection, and a kill switch for AI agents. Embeddable. One SDK.
+
+15 minutes — I'd love to explore whether Bulwark could be a value-add for your platform customers.
+
+[Your name]
+
+---
+
+## Email 8: Decagon
+
+**To:** CTO / VP Engineering, Decagon
+**Subject:** Your AI resolves tickets and processes refunds. What's the safety net?
+
+Hi [Name],
+
+Decagon's AI agents handle real support tickets — resolving issues, processing refunds, accessing customer data. That's high-stakes. One agent hallucinating a refund policy or leaking PII turns a customer win into a compliance nightmare.
+
+We're building Bulwark: real-time monitoring and automated containment for AI agents. Behavioral alerts in seconds. Kill switch in milliseconds.
+
+15 minutes — I'd love to hear how your team ensures agent actions stay within bounds.
+
+[Your name]
+
+---
+
+## Email 9: Moveworks
+
+**To:** VP Engineering, Moveworks
+**Subject:** Your agents touch employee data and IT systems. What's your containment plan?
+
+Hi [Name],
+
+Moveworks' AI agents handle IT support, HR queries, and internal operations — with access to employee data, IT systems, and sensitive records. If an agent oversteps — accesses the wrong records, resets the wrong permissions, leaks internal data — the blast radius is enormous.
+
+We're building Bulwark: real-time behavioral monitoring and a kill switch for AI agents. Full visibility. Instant containment. Policy enforcement that doesn't sleep.
+
+15 minutes to discuss agent safety for enterprise-internal AI?
+
+[Your name]
+
+---
+
+## Email 10: MultiOn
+
+**To:** CTO, MultiOn
+**Subject:** Your agent shops and browses for users. What catches it before it buys the wrong thing?
+
+Hi [Name],
+
+MultiOn's agents browse the web, fill carts, and make purchases on behalf of users. That's a game-changer — but one misfire could mean an unauthorized transaction, a wrong purchase, or an action the user never intended.
+
+We're building Bulwark: real-time monitoring and automated containment for AI agents. See every action. Kill rogue behavior instantly.
+
+15 minutes — I'd love to hear how you're thinking about safety for agents handling financial actions.
+
+[Your name]
+
+---
+
 ## Send Strategy
 - **Personalize** [Name] and any specific product details before sending
 - **Send Tuesday or Wednesday AM** (highest open rates for cold B2B)
-- **Follow up** 3 business days later if no reply — shorter, one-line nudge
-- **Track** opens and replies in a shared sheet
+- **Send in batches:** Emails 1-5 on Tuesday, Emails 6-10 on Wednesday (avoids spam filters, allows A/B testing subject lines)
+- **Follow up** 3 business days later if no reply — shorter, one-line nudge:
+  > "Hi [Name] — following up on this. Happy to work around your schedule. Even 10 minutes would be valuable."
+- **Track** opens and replies in a shared sheet (columns: Company, Contact, Email Sent Date, Opened, Replied, Call Scheduled)
