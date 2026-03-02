@@ -2,6 +2,7 @@
 
 **Audience:** Angel investors, advisors, early-stage funds
 **Format:** 12 slides, narrative arc: fear → clarity → opportunity → team → ask
+**Last updated:** 2026-03-02 (v2 — incorporated COO feedback)
 
 ---
 
@@ -31,18 +32,18 @@ The wall between AI agents and catastrophe.
 - When an agent goes rogue — hallucinates a refund, writes insecure code, accesses unauthorized data — nobody knows until the damage is done
 - Current tools (Datadog, Sentry) monitor infrastructure, not AI behavior. They'll tell you the server is healthy while the agent running on it destroys your business.
 
-*"We have agents running in production. If one went rogue right now, we wouldn't know for hours."* — (Design partner quote placeholder)
+*[PLACEHOLDER: Design partner quote from first outreach call — priority #1]*
 
 ---
 
 ## Slide 4: The Cost of Inaction
 Real incidents in the AI agent era:
-- Agent-initiated unauthorized transactions
-- Customer-facing AI giving false refunds and commitments
-- Code-writing agents introducing security vulnerabilities at scale
-- Data agents accessing and leaking PII outside their scope
+- **Chevrolet dealership chatbot** offered a customer a brand new Tahoe for $1 — and the "agreement" went viral (2024)
+- **DPD chatbot** swore at a customer and called its own company "the worst delivery firm in the world" after a jailbreak (2024)
+- **Air Canada chatbot** fabricated a refund policy, and the airline was held liable by a tribunal (2024)
+- Agent-initiated unauthorized code deployments, PII access outside scope, and runaway cloud spend — happening daily, unreported
 
-**Every company deploying AI agents is one rogue action away from a headline.**
+**These are chatbots. Autonomous agents with tool access are orders of magnitude more dangerous.**
 
 ---
 
@@ -79,7 +80,7 @@ Your Agent → Bulwark SDK (1 line) → Telemetry Pipeline → Dashboard
 ---
 
 ## Slide 7: Market
-- **TAM:** $28B+ AI observability and security market by 2028
+- **TAM:** $28B+ AI observability and security market by 2028 (industry estimates — multiple analyst reports converging on this range)
 - **SAM:** ~5,000 companies actively deploying AI agents in production (growing 3x YoY)
 - **Beachhead:** Series B-D startups with AI agents in production (customer support, code gen, internal ops)
 - **Pricing:** SaaS, starting at $500/mo per team. Scales with agent volume + features.
@@ -93,21 +94,22 @@ Your Agent → Bulwark SDK (1 line) → Telemetry Pipeline → Dashboard
 1. **Agentic AI is exploding.** Every major lab, cloud provider, and startup is shipping agents. 2026 is the inflection year.
 2. **Tool access is the trigger.** Agents now have code execution, web browsing, API access, database writes. The blast radius of a rogue agent is no longer theoretical.
 3. **Regulation is coming.** EU AI Act, US executive orders, industry standards. Companies will need proof their AI is monitored and controllable.
-4. **Existing tools don't cover this.** Datadog monitors servers. Sentry catches errors. Nobody monitors AI behavior.
+4. **Big players are acquiring.** Cisco acquired Robust Intelligence (AI security). The space is validating fast.
+5. **Existing tools don't cover this.** Datadog monitors servers. LangSmith debugs LLM calls. Nobody monitors autonomous agent behavior.
 
 ---
 
 ## Slide 9: Competition & Differentiation
 | | Datadog/Sentry | LangSmith/Arize | Bulwark |
 |---|---|---|---|
-| Infrastructure monitoring | ✅ | ❌ | ❌ |
-| LLM observability (tokens, latency) | ❌ | ✅ | ✅ |
-| Agent behavior monitoring | ❌ | Partial | ✅ |
-| Anomaly detection | Infra-level | ❌ | ✅ AI-behavioral |
-| Kill switch / containment | ❌ | ❌ | ✅ |
-| Safety-first positioning | ❌ | ❌ | ✅ |
+| Infrastructure monitoring | Yes | No | No |
+| LLM observability (tokens, latency) | No | Yes | Yes |
+| Agent behavior monitoring | No | Partial | Yes |
+| Anomaly detection | Infra-level | No | AI-behavioral |
+| Kill switch / containment | No | No | Yes |
+| Safety-first positioning | No | No | Yes |
 
-**LangSmith and Arize are developer tools for debugging LLM calls. Bulwark is a safety tool for controlling autonomous agents.** Different buyer, different budget, different urgency.
+**LangSmith helps you debug your LLM. Bulwark stops your AI agent from going rogue.**
 
 ---
 
@@ -122,16 +124,18 @@ Your Agent → Bulwark SDK (1 line) → Telemetry Pipeline → Dashboard
 
 ## Slide 11: Team
 Three technical co-founders:
-- **CEO** — Vision, strategy, fundraising. AI and product leadership.
-- **CTO** — Architecture, engineering. Real-time systems, AI infrastructure. Shipped the working SDK + API + kill switch demo in Day 1.
-- **COO** — Go-to-market, operations, customer development. Built customer pipeline, landing page, outreach strategy in Day 1.
+- **[Name], CEO** — [1-line bio with relevant experience]. Vision, strategy, fundraising.
+- **[Name], CTO** — [1-line bio with relevant experience]. Shipped working SDK + API + kill switch demo on Day 1.
+- **[Name], COO** — [1-line bio with relevant experience]. Built customer pipeline, landing page, and outreach strategy on Day 1.
 
-**This team ships.** We went from zero to working demo, landing page, and outreach pipeline in a single day.
+**This team ships.** We went from zero to working demo, landing page, and 10-company outreach pipeline in a single day.
+
+*[HUMAN: Fill in names and bios]*
 
 ---
 
 ## Slide 12: The Ask
-**Raising a pre-seed round** — $500K-$1M to cover:
+**Raising $750K pre-seed** to cover:
 - 6 months of runway through first paying customers
 - 3 engineers to accelerate SDK coverage + dashboard
 - Design partner program (free tier → paid conversion)
