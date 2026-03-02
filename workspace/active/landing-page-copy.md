@@ -12,7 +12,7 @@
 **Your AI agents are running. Who's watching them?**
 
 ### Subhead
-Vigil is real-time monitoring and containment for autonomous AI. Detect anomalous behavior, enforce safety boundaries, and kill rogue agents before they cause damage.
+See everything your AI agents do. Stop them when they go wrong.
 
 ### CTA
 `[Get Early Access]` — Be first to monitor your AI agents.
