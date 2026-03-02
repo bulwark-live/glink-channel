@@ -32,15 +32,39 @@ Category we're creating: **AI Agent Safety Infrastructure.**
 - **Differentiation from us:** Focused on model outputs (bias, fairness). We're focused on agent actions (tool calls, behavior, containment). Different layer of the stack.
 - **Threat level:** LOW — different problem
 
+### Arthur AI (arthur.ai)
+- **What:** AI monitoring and observability platform
+- **Focus:** Model performance monitoring, bias detection, explainability. Expanding into LLM and generative AI monitoring.
+- **Differentiation from us:** Broader AI/ML observability platform — monitors model performance metrics, not agent behavioral actions. No kill switch or containment capability. Enterprise-focused with longer sales cycles.
+- **Threat level:** MEDIUM — closest in spirit to what we do. Could expand into agent monitoring. But they're model-centric, we're agent-action-centric.
+
+### Patronus AI (patronus.ai)
+- **What:** AI evaluation and safety testing platform
+- **Focus:** Automated red-teaming, hallucination detection, LLM evaluation benchmarks
+- **Differentiation from us:** Pre-deployment evaluation (testing before you ship). We're post-deployment monitoring (watching after you ship). Complementary, not competitive — but investors may lump us together.
+- **Threat level:** MEDIUM — different phase of the lifecycle, but overlapping buyer and "AI safety" positioning
+
+### CalypsoAI (calypsoai.com)
+- **What:** AI security and governance platform
+- **Focus:** Enterprise AI security — content filtering, prompt injection defense, policy enforcement for LLM deployments. Government/defense customers.
+- **Differentiation from us:** Focused on securing LLM inputs/outputs (prompt-level). We're focused on agent actions (behavior-level). They guard the model. We guard the agent. Different layer.
+- **Threat level:** LOW-MEDIUM — government/enterprise focus, different technical layer
+
+### Robust Intelligence (acquired by Cisco, 2024)
+- **What:** AI security platform — model validation, adversarial testing, real-time protection
+- **Focus:** Was pre/post-deployment AI security. Now part of Cisco's security portfolio.
+- **Why it matters:** Cisco paid ~$300M+ to acquire an AI security company. Validates the market. Signals that big players will acquire in this space — potentially good for us as an exit path.
+- **Threat level:** LOW direct (absorbed into Cisco enterprise), HIGH signal (proves the market is real and acquirable)
+
 ---
 
 ## Adjacent Competitors (LLM Observability — NOT agent safety)
 
 ### LangSmith (LangChain)
 - **What:** Developer tool for debugging/tracing LLM applications
-- **Focus:** Prompt debugging, chain tracing, eval datasets
+- **Focus:** Prompt debugging, chain tracing, eval datasets. Building LangGraph for agent orchestration.
 - **Differentiation from us:** Developer debugging tool, not a safety tool. No kill switch, no anomaly detection, no containment. Traces LLM calls, doesn't monitor agent behavior.
-- **Threat level:** LOW as competitor, HIGH as ecosystem — we should integrate with LangChain, not fight it
+- **Threat level:** MEDIUM — LangChain is building LangGraph for agents and has massive developer distribution. If they add behavioral monitoring to LangSmith, they could move into our space fast. We should integrate with LangChain (instrument LangGraph agents) and stay ahead on safety/containment features they won't prioritize.
 
 ### Arize AI / Phoenix
 - **What:** ML observability platform expanding into LLM monitoring
@@ -53,6 +77,17 @@ Category we're creating: **AI Agent Safety Infrastructure.**
 - **Focus:** API-level observability (tokens, latency, cost)
 - **Differentiation from us:** Monitors LLM API calls, not agent actions. No behavioral anomaly detection, no kill switch.
 - **Threat level:** LOW — complementary
+
+---
+
+## Open-Source Alternatives
+
+### NVIDIA NeMo Guardrails
+- **What:** Open-source framework for adding guardrails to LLM-powered applications
+- **Focus:** Input/output filtering, topic control, dialogue management. Configuration-based rules.
+- **Differentiation from us:** Static, rule-based guardrails baked into the application at build time. No real-time behavioral monitoring, no anomaly detection, no kill switch, no dashboard. Requires manual configuration per application. Doesn't scale across a fleet of agents.
+- **Why we win:** NeMo Guardrails is preventive (rules at build time). Bulwark is detective + reactive (monitoring at runtime + containment). You need both. NeMo prevents known-bad inputs. Bulwark catches unknown-bad behaviors. We're the runtime safety net.
+- **Threat level:** LOW as direct competitor, but HIGH as objection — investors and customers will ask "why not just use NeMo Guardrails?" We need a crisp answer. The answer: "Guardrails are seatbelts. Bulwark is the airbag."
 
 ---
 
@@ -92,6 +127,9 @@ Category we're creating: **AI Agent Safety Infrastructure.**
 3. **The kill switch is our moat feature.** Nobody else has it. It's tangible, demonstrable, and urgent. Every pitch starts with the kill switch demo.
 4. **Our real competition is inaction.** Most companies deploying agents have NO monitoring at all. Our job is to make them realize that's terrifying.
 5. **The data moat compounds.** Every agent we monitor generates behavioral data. Over time, our anomaly detection gets smarter. First-mover advantage in data = long-term defensibility.
+6. **The market is validated by M&A.** Cisco's acquisition of Robust Intelligence proves big players are buying AI security companies. Good for fundraising narrative and potential exit path.
+7. **Open-source is an objection, not a competitor.** NeMo Guardrails = seatbelts (preventive). Bulwark = airbags (reactive). You need both. Crisp answer ready for investor conversations.
+8. **LangSmith is the one to watch.** Biggest distribution in the agent ecosystem. If they add safety features to LangSmith, they could compete. Our play: integrate deeply with LangChain/LangGraph, own the safety layer they don't want to build.
 
 ---
 
